@@ -1,0 +1,10 @@
+# 明文卡密存档 —— 千万不要提交到公开仓库，也不要上传到托管平台
+_codes/
+codes-*.txt
+deploy.zip
+.DS_Store
+
+# 打包产物（由 scripts/build-*.js 生成，可随时重建）
+deploy/
+deploy-single/
+deploy.zip
