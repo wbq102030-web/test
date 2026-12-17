@@ -8,3 +8,7 @@ deploy.zip
 deploy/
 deploy-single/
 deploy.zip
+
+.env.test
+
+dist/

@@ -1,0 +1,8 @@
+{
+  "name": "heart-archive-activation",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=24" },
+  "scripts": { "start": "node index.js" },
+  "dependencies": { "@cloudbase/node-sdk": "^4.0.0" }
+}
