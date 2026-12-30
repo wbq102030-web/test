@@ -12,3 +12,5 @@ deploy.zip
 .env.test
 
 dist/
+__pycache__/
+*.pyc
